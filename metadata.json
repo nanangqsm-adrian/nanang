@@ -1,0 +1,5 @@
+{
+  "name": "SmartJadwal - Asisten Pelajaran Pintar",
+  "description": "Aplikasi jadwal pelajaran cerdas yang otomatis menyesuaikan dengan waktu real-time, menampilkan kelas hari ini dan persiapan untuk esok hari, dilengkapi dengan asisten AI Gemini.",
+  "requestFramePermissions": []
+}
